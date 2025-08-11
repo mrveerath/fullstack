@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Todos</title>
+</head>
+
+<body>
+    <div class="user_name_container">
+        <form class="user_name_form">
+            <input placeholder="Enter Your Username To Proceed" required aria-required="true" type="text">
+        </form>
+    </div>
+    <div class="form-container">
+        <div>
+            <span class="close">X</span>
+            <textarea placeholder="coding.." name="todo" id="todo"></textarea>
+            <button class="submit_todo">Create</button>
+        </div>
+    </div>
+    <nav>
+        <span>Todos.</span>
+        <button class="open">+</button>
+    </nav>
+    <div class="todo-containers">
+        <div class="pending_todos todo-lists">
+            <h1>Pending Works</h1>
+        </div>
+        <div class="completed_todos todo-lists">
+            <h1>Complete Works</h1>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="./script.js" type="module" crossorigin="anonymous" defer></script>
+</body>
+
+</html>
